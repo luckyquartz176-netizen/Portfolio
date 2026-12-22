@@ -1,0 +1,111 @@
+.skills-page {
+  width: 100%;
+  max-width: 1126px;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: start;
+  gap: clamp(36px, 6vw, 76px);
+  margin: 0 auto;
+  padding: clamp(48px, 8vw, 92px) clamp(24px, 5vw, 64px);
+  text-align: left;
+}
+
+.skills-page__intro {
+  padding-top: 10px;
+}
+
+.skills-page__intro p {
+  margin: 0 0 20px;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.skills-page__heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.skills-page__heading img {
+  width: 52px;
+  height: 52px;
+  flex: 0 0 52px;
+  object-fit: contain;
+}
+
+.skills-page__heading h1 {
+  margin: 0;
+  font-size: clamp(25px, 3vw, 36px);
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+
+.skills-page__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skills-page__item {
+  min-height: 72px;
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  padding: 14px 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--social-bg);
+  color: var(--text-h);
+  font-size: 14px;
+  font-weight: 650;
+  text-align: center;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.skills-page__item:hover {
+  border-color: var(--accent-border);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 800px) {
+  .skills-page {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 48px;
+  }
+
+  .skills-page__intro {
+    max-width: 620px;
+  }
+}
+
+@media (max-width: 520px) {
+  .skills-page {
+    padding: 36px 20px 48px;
+  }
+
+  .skills-page__intro p {
+    font-size: 16px;
+  }
+
+  .skills-page__heading {
+    gap: 10px;
+    margin-bottom: 22px;
+  }
+
+  .skills-page__heading img {
+    width: 42px;
+    height: 42px;
+    flex-basis: 42px;
+  }
+
+  .skills-page__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+}

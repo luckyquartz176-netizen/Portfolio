@@ -4,7 +4,6 @@ import './header.css'
 
 const navigationItems = [
     { label: 'Home', to: '/' },
-    { label: 'About', to: '/about' },
     { label: 'Skills', to: '/skills' },
     { label: 'Projects', to: '/projects' },
     { label: 'Contacts', to: '/contacts' },
