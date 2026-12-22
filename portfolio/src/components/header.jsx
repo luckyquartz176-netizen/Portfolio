@@ -30,6 +30,11 @@ function Header() {
                     </NavLink>
                 ))}
             </nav>
+
+            <span className="header__availability">
+                <span className="header__availability-dot" aria-hidden="true" />
+                Available for opportunities
+            </span>
         </header>
     )
 }

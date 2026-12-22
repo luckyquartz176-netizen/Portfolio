@@ -1,4 +1,5 @@
 import skillsImage from '../assets/skills.png'
+import PageActions from '../components/shared'
 import './SkillsPage.css'
 
 const skills = [
@@ -42,6 +43,8 @@ function SkillsPage() {
           ))}
         </ul>
       </div>
+
+      <PageActions showWork showContact label="Explore my portfolio" />
     </section>
   )
 }

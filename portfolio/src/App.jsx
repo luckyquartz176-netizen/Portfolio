@@ -3,6 +3,7 @@ import Header from './components/header'
 import Footer from './components/footer'
 import HomePage from './pages/HomePage.jsx'
 import SkillsPage from './pages/SkillsPage.jsx'
+import ProjectsPage from './pages/ProjectsPage.jsx'
 
 function Layout() {
   return (
@@ -16,10 +17,6 @@ function Layout() {
   )
 }
 
-function Page({ title }) {
-  return <h1>{title}</h1>
-}
-
 function App() {
   return (
     <BrowserRouter>
@@ -27,8 +24,8 @@ function App() {
         <Route element={<Layout />}>
           <Route path="/" element={<HomePage />} />
           <Route path="/skills" element={<SkillsPage />} />
-          <Route path="/projects" element={<Page />} />
-          <Route path="/contacts" element={<Page />} />
+          <Route path="/projects" element={<ProjectsPage />} />
+          <Route path="/contacts" element={<ContactPage />} />
         </Route>
       </Routes>
     </BrowserRouter>

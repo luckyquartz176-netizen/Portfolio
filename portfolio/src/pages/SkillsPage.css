@@ -11,6 +11,10 @@
   text-align: left;
 }
 
+.skills-page > .page-actions {
+  grid-column: 1 / -1;
+}
+
 .skills-page__intro {
   padding-top: 10px;
 }

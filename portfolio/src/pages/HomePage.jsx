@@ -1,5 +1,5 @@
 import codeImage from '../assets/code.jpg'
-import { Link } from 'react-router-dom'
+import PageActions from '../components/shared'
 import './HomePage.css'
 
 function HomePage() {
@@ -35,18 +35,7 @@ function HomePage() {
         </div>
       </div>
 
-      <nav className="home__actions" aria-label="Explore my portfolio">
-        <Link className="home__button home__button--primary" to="/projects">
-          See my work
-        </Link>
-        <Link className="home__button home__button--secondary" to="/contacts">
-          Contact me
-        </Link>
-        <span className="home__availability">
-          <span className="home__availability-dot" aria-hidden="true" />
-          Available for opportunities
-        </span>
-      </nav>
+      <PageActions showWork showContact label="Explore my portfolio" />
     </section>
   )
 }
