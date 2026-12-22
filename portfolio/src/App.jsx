@@ -1,6 +1,7 @@
 import { BrowserRouter, Outlet, Route, Routes } from 'react-router-dom'
 import Header from './components/header'
 import Footer from './components/footer'
+import HomePage from './pages/homePage'
 
 function Layout() {
   return (
@@ -23,7 +24,7 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route element={<Layout />}>
-          <Route path="/" element={<Page />} />
+          <Route path="/" element={<HomePage />} />
           <Route path="/about" element={<Page />} />
           <Route path="/skills" element={<Page />} />
           <Route path="/projects" element={<Page />} />
